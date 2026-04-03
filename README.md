@@ -12,4 +12,4 @@ This project implements A* algorithm to find shortest path in a smart city.
 python src/main.py
 
 ## 👩‍💻 Author
-Your Name
+G Joshika
