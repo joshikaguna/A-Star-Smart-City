@@ -1,0 +1,15 @@
+from astar import astar
+
+grid = [
+    [0, 0, 0, 0],
+    [1, 1, 0, 1],
+    [0, 0, 0, 0],
+    [0, 1, 1, 0]
+]
+
+start = (0, 0)
+end = (3, 3)
+
+path = astar(grid, start, end)
+
+print("Shortest Path:", path)
